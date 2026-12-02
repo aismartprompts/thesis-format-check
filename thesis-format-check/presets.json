@@ -1,0 +1,388 @@
+[
+ {
+  "key": "loyola",
+  "university": "Loyola University Chicago",
+  "unit": "in",
+  "margins": {
+   "left": 1,
+   "top": 1,
+   "right": 1,
+   "bottom": 1
+  },
+  "min_pt": 12,
+  "spacing": 2,
+  "size": "letter",
+  "roman": true,
+  "source_url": "https://www.luc.edu/media/lucedu/gradschool/pdfs/Formatting%20Manual%202026.pdf",
+  "summary": "https://aismartprompts.com/thesis-formatter/loyola-university-chicago-thesis-formatting.html"
+ },
+ {
+  "key": "mtu",
+  "university": "Michigan Technological University",
+  "unit": "in",
+  "margins": {
+   "left": 1.5,
+   "top": 1,
+   "right": 1,
+   "bottom": 1
+  },
+  "min_pt": 12,
+  "spacing": 1,
+  "size": "letter",
+  "roman": true,
+  "source_url": "https://www.mtu.edu/gradschool/policies-procedures/theses-dissertations/pdfs/guide.pdf",
+  "summary": "https://aismartprompts.com/thesis-formatter/michigan-tech-thesis-formatting.html"
+ },
+ {
+  "key": "man",
+  "university": "The University of Manchester",
+  "unit": "mm",
+  "margins": {
+   "left": 40,
+   "top": 15,
+   "right": 15,
+   "bottom": 15
+  },
+  "min_pt": 12,
+  "spacing": 1.5,
+  "size": null,
+  "roman": false,
+  "source_url": "https://documents.manchester.ac.uk/display.aspx?DocID=7420",
+  "summary": "https://aismartprompts.com/thesis-formatter/university-of-manchester-thesis-formatting.html"
+ },
+ {
+  "key": "tamu",
+  "university": "Texas A&M University",
+  "unit": "in",
+  "margins": {
+   "left": 1,
+   "top": 1,
+   "right": 1,
+   "bottom": 1
+  },
+  "min_pt": 12,
+  "spacing": 2,
+  "size": "letter",
+  "roman": true,
+  "source_url": "https://grad.tamu.edu/degree-completion/thesis-and-dissertation/writing-tools/20260603-tamu-tds-guidelines.pdf",
+  "summary": "https://aismartprompts.com/thesis-formatter/texas-am-thesis-formatting-requirements.html"
+ },
+ {
+  "key": "utaustin",
+  "university": "The University of Texas at Austin",
+  "unit": "in",
+  "margins": {},
+  "min_pt": 12,
+  "spacing": 1.5,
+  "size": null,
+  "roman": false,
+  "source_url": "https://utexas.box.com/s/ffag6al7b0eaaqcheml6dcot9u3z6zit",
+  "summary": "https://aismartprompts.com/thesis-formatter/ut-austin-thesis-formatting-requirements.html"
+ },
+ {
+  "key": "osu",
+  "university": "The Ohio State University",
+  "unit": "in",
+  "margins": {
+   "left": 1,
+   "top": 1,
+   "right": 1,
+   "bottom": 1
+  },
+  "min_pt": 10,
+  "spacing": 1.5,
+  "size": null,
+  "roman": true,
+  "source_url": "https://gradsch.osu.edu/current-students/dissertations-and-theses/document-preparation/formatting-guidelines-theses",
+  "summary": "https://aismartprompts.com/thesis-formatter/ohio-state-thesis-formatting-requirements.html"
+ },
+ {
+  "key": "uf",
+  "university": "University of Florida",
+  "unit": "in",
+  "margins": {
+   "left": 1,
+   "top": 1,
+   "right": 1,
+   "bottom": 1
+  },
+  "min_pt": 12,
+  "spacing": 2,
+  "size": "letter",
+  "roman": false,
+  "source_url": "https://grad.ufl.edu/current/academics/tdp/formatting/",
+  "summary": "https://aismartprompts.com/thesis-formatter/university-of-florida-thesis-formatting-requirements.html"
+ },
+ {
+  "key": "purdue",
+  "university": "Purdue University",
+  "unit": "in",
+  "margins": {
+   "left": 1,
+   "top": 1,
+   "right": 1,
+   "bottom": 1
+  },
+  "min_pt": 12,
+  "spacing": 1.5,
+  "size": "letter",
+  "roman": false,
+  "source_url": "https://www.purdue.edu/academics/ogsps/thesis/templates/",
+  "summary": "https://aismartprompts.com/thesis-formatter/purdue-thesis-formatting-requirements.html"
+ },
+ {
+  "key": "psu",
+  "university": "The Pennsylvania State University",
+  "unit": "in",
+  "margins": {
+   "left": 0.75,
+   "top": 0.75,
+   "right": 0.75,
+   "bottom": 0.75
+  },
+  "min_pt": 10,
+  "spacing": 1,
+  "size": null,
+  "roman": true,
+  "source_url": "https://gradschool.psu.edu/assets/uploads/documents/Thesis-and-Dissertation-Handbook08272026.pdf",
+  "summary": "https://aismartprompts.com/thesis-formatter/penn-state-thesis-formatting-requirements.html"
+ },
+ {
+  "key": "asu",
+  "university": "Arizona State University",
+  "unit": "in",
+  "margins": {
+   "left": 1.25,
+   "top": 1,
+   "right": 1.25,
+   "bottom": 1
+  },
+  "min_pt": 10,
+  "spacing": 2,
+  "size": null,
+  "roman": true,
+  "source_url": "https://graduate.asu.edu/current-students/completing-your-degree/formatting-your-thesis-or-dissertation/asu-graduate-college",
+  "summary": "https://aismartprompts.com/thesis-formatter/arizona-state-thesis-formatting-requirements.html"
+ },
+ {
+  "key": "umich",
+  "university": "University of Michigan",
+  "unit": "in",
+  "margins": {
+   "left": 1,
+   "top": 1,
+   "right": 1,
+   "bottom": 1
+  },
+  "min_pt": 12,
+  "spacing": 1.5,
+  "size": null,
+  "roman": true,
+  "source_url": "https://rackham.umich.edu/navigating-your-degree/formatting-guidelines/",
+  "summary": "https://aismartprompts.com/thesis-formatter/university-of-michigan-dissertation-formatting-requirements.html"
+ },
+ {
+  "key": "uiuc",
+  "university": "University of Illinois Urbana-Champaign",
+  "unit": "in",
+  "margins": {
+   "left": 1,
+   "top": 1,
+   "right": 1,
+   "bottom": 1
+  },
+  "min_pt": 10,
+  "spacing": 1.5,
+  "size": null,
+  "roman": false,
+  "source_url": "https://grad.illinois.edu/academics/thesis-dissertation/format-requirements",
+  "summary": "https://aismartprompts.com/thesis-formatter/illinois-thesis-formatting-requirements.html"
+ },
+ {
+  "key": "uwmadison",
+  "university": "University of Wisconsin–Madison",
+  "unit": "in",
+  "margins": {
+   "left": 1,
+   "top": 1,
+   "right": 1,
+   "bottom": 1
+  },
+  "min_pt": 12,
+  "spacing": 2,
+  "size": null,
+  "roman": true,
+  "source_url": "https://grad.wisc.edu/wp-content/uploads/sites/454/2026/07/Dissertation-Formatting-Checklist-1.pdf",
+  "summary": "https://aismartprompts.com/thesis-formatter/uw-madison-dissertation-formatting-requirements.html"
+ },
+ {
+  "key": "gatech",
+  "university": "Georgia Institute of Technology",
+  "unit": "in",
+  "margins": {
+   "left": 1.5,
+   "top": 1,
+   "right": 1,
+   "bottom": 1
+  },
+  "min_pt": 11,
+  "spacing": 1.5,
+  "size": null,
+  "roman": true,
+  "source_url": "https://grad.gatech.edu/theses-dissertations",
+  "summary": "https://aismartprompts.com/thesis-formatter/georgia-tech-thesis-formatting-requirements.html"
+ },
+ {
+  "key": "ncsu",
+  "university": "North Carolina State University",
+  "unit": "in",
+  "margins": {
+   "left": 1,
+   "top": 1,
+   "right": 1,
+   "bottom": 1
+  },
+  "min_pt": 0,
+  "spacing": 1.5,
+  "size": "letter",
+  "roman": true,
+  "source_url": "https://grad.ncsu.edu/students/etd/etd-guide/introduction-to-etd-requirements/",
+  "summary": "https://aismartprompts.com/thesis-formatter/nc-state-thesis-formatting-requirements.html"
+ },
+ {
+  "key": "fsu",
+  "university": "Florida State University",
+  "unit": "in",
+  "margins": {
+   "left": 1,
+   "top": 1,
+   "right": 1,
+   "bottom": 1
+  },
+  "min_pt": 12,
+  "spacing": 1.5,
+  "size": null,
+  "roman": true,
+  "source_url": "https://gradschool.fsu.edu/current-students/thesis-treatise-and-dissertation/formatting-guidelines",
+  "summary": "https://aismartprompts.com/thesis-formatter/florida-state-thesis-formatting-requirements.html"
+ },
+ {
+  "key": "msu",
+  "university": "Michigan State University",
+  "unit": "in",
+  "margins": {
+   "left": 1,
+   "top": 1,
+   "right": 1,
+   "bottom": 1
+  },
+  "min_pt": 10,
+  "spacing": 1.5,
+  "size": "letter",
+  "roman": true,
+  "source_url": "https://grad.msu.edu/academics/theses-and-dissertations/formatting-your-document/etd-formatting-guide",
+  "summary": "https://aismartprompts.com/thesis-formatter/michigan-state-thesis-formatting-requirements.html"
+ },
+ {
+  "key": "ttu",
+  "university": "Texas Tech University",
+  "unit": "in",
+  "margins": {
+   "left": 1,
+   "top": 1,
+   "right": 1,
+   "bottom": 1
+  },
+  "min_pt": 10,
+  "spacing": 1.5,
+  "size": null,
+  "roman": true,
+  "source_url": "https://www.depts.ttu.edu/gradschool/academic/thesis_diss/forms/2026-2027/Formatting_Manual_2026_Update.pdf",
+  "summary": "https://aismartprompts.com/thesis-formatter/texas-tech-thesis-formatting-requirements.html"
+ },
+ {
+  "key": "isu",
+  "university": "Iowa State University",
+  "unit": "in",
+  "margins": {
+   "left": 1,
+   "top": 1,
+   "right": 1,
+   "bottom": 1
+  },
+  "min_pt": 11,
+  "spacing": 2,
+  "size": null,
+  "roman": true,
+  "source_url": "https://cce.grad-college.iastate.edu/thesisdissertation-format-requirements",
+  "summary": "https://aismartprompts.com/thesis-formatter/iowa-state-thesis-formatting-requirements.html"
+ },
+ {
+  "key": "rutgers",
+  "university": "Rutgers University–New Brunswick",
+  "unit": "in",
+  "margins": {
+   "left": 1,
+   "top": 1,
+   "right": 1,
+   "bottom": 1
+  },
+  "min_pt": 10,
+  "spacing": 2,
+  "size": null,
+  "roman": true,
+  "source_url": "https://grad.rutgers.edu/academics/graduation/electronic-thesis-and-dissertation-style-guide",
+  "summary": "https://aismartprompts.com/thesis-formatter/rutgers-thesis-formatting-requirements.html"
+ },
+ {
+  "key": "umn",
+  "university": "University of Minnesota Twin Cities",
+  "unit": "in",
+  "margins": {
+   "left": 1,
+   "top": 1,
+   "right": 1,
+   "bottom": 1
+  },
+  "min_pt": null,
+  "spacing": null,
+  "size": null,
+  "roman": true,
+  "source_url": "https://onestop.umn.edu/academics/grad-and-professional/thesis-or-dissertation-submission",
+  "summary": "https://aismartprompts.com/thesis-formatter/university-of-minnesota-thesis-formatting-requirements.html"
+ },
+ {
+  "key": "tor",
+  "university": "University of Toronto",
+  "unit": "mm",
+  "margins": {
+   "left": 32,
+   "top": 20,
+   "right": 20,
+   "bottom": 20
+  },
+  "min_pt": 10,
+  "spacing": 1.5,
+  "size": "letter",
+  "roman": true,
+  "source_url": "https://www.sgs.utoronto.ca/current-students/program-completion/producing-your-thesis/",
+  "summary": "https://aismartprompts.com/thesis-formatter/university-of-toronto-thesis-formatting-requirements.html"
+ },
+ {
+  "key": "ubc",
+  "university": "University of British Columbia",
+  "unit": "in",
+  "margins": {
+   "left": 1,
+   "top": 0.75,
+   "right": 0.75,
+   "bottom": 0.75
+  },
+  "min_pt": 10,
+  "spacing": null,
+  "size": "letter",
+  "roman": true,
+  "source_url": "https://www.grad.ubc.ca/current-students/dissertation-thesis-preparation/page-layout-margins-numbering",
+  "summary": "https://aismartprompts.com/thesis-formatter/ubc-thesis-formatting-requirements.html"
+ }
+]
